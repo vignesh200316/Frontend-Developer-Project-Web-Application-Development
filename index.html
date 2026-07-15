@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StoreFront — Product Catalog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">Store<span>Front</span></div>
+      <nav class="nav-links">
+        <a href="#catalog">Catalog</a>
+        <a href="#" id="cart-toggle" class="cart-btn">
+          Cart <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Find gear you'll actually use.</h1>
+    <p>Browse, filter, and add to cart — all rendered dynamically with vanilla JavaScript.</p>
+  </section>
+
+  <main id="catalog" class="catalog-section">
+    <div class="controls">
+      <input type="text" id="search-input" placeholder="Search products…" aria-label="Search products">
+      <div class="category-filters" id="category-filters">
+        <!-- category buttons injected by JS -->
+      </div>
+    </div>
+
+    <p id="results-count" class="results-count"></p>
+
+    <div id="product-grid" class="product-grid">
+      <!-- product cards injected by JS -->
+    </div>
+
+    <p id="empty-state" class="empty-state" hidden>No products match your search. Try a different term or category.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with HTML5, CSS3 &amp; vanilla JavaScript — demo project by Vignesh V.</p>
+  </footer>
+
+  <!-- Slide-out cart panel -->
+  <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+    <div class="cart-panel-header">
+      <h2>Your Cart</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+  <div id="cart-overlay" class="cart-overlay" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
